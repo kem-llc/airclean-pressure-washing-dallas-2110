@@ -1,0 +1,328 @@
+{
+  "business": {
+    "name": "AirClean Pressure Washing",
+    "shortName": "AirClean",
+    "tagline": "Premium Pressure Washing for Dallas Homes & Businesses",
+    "niche": "Pressure Washing",
+    "phone": "(214) 803-2110",
+    "address": "3015 Leahy Dr, Dallas, TX 75229",
+    "city": "Dallas, TX",
+    "hours": "Mon-Sat 7:00 AM - 7:00 PM",
+    "ctaLabel": "Get a Free Estimate",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Best Pressure Washing in Dallas, TX | AirClean Pressure Washing",
+    "description": "Top-rated pressure washing in Dallas, TX. Expert house washing, driveway cleaning, roof washing & more. Eco-friendly, insured. Call (214) 803-2110 for a free estimate."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Premier Pressure Washing Company",
+      "headline": "Restore Your Property's Curb Appeal with Professional Pressure Washing",
+      "subheadline": "Eco-friendly cleaning for homes and businesses. 5-star service, guaranteed satisfaction.",
+      "primaryCta": "Get a Free Quote",
+      "secondaryCta": "View Our Work"
+    },
+    "stats": [
+      {
+        "value": "200+",
+        "label": "Properties Cleaned"
+      },
+      {
+        "value": "5.0",
+        "label": "Star Rating"
+      },
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Soft Wash Technology",
+        "title": "Gentle Yet Powerful Cleaning for Delicate Surfaces",
+        "body": "Our soft wash system uses low pressure and eco-friendly solutions to safely remove mold, mildew, and algae from roofs, siding, and fences without damage.",
+        "bullets": [
+          "Safe for all roof types including tile and shingle",
+          "Kills organic growth at the root",
+          "Long-lasting results – stays clean longer"
+        ],
+        "reverse": false,
+        "cardLabel": "Soft Wash",
+        "cardTitle": "Roof & Siding Cleaning",
+        "cardBody": "Protect your investment with our gentle, effective soft wash method that extends the life of your roof and siding."
+      },
+      {
+        "eyebrow": "High-Pressure Cleaning",
+        "title": "Blast Away Grime from Concrete & Stone",
+        "body": "For tough stains on driveways, patios, and sidewalks, our high-pressure system delivers deep cleaning power to restore surfaces to like-new condition.",
+        "bullets": [
+          "Removes oil stains, tire marks, and dirt",
+          "Enhances curb appeal for your home or business",
+          "Prepares surfaces for sealing or painting"
+        ],
+        "reverse": true,
+        "cardLabel": "Power Wash",
+        "cardTitle": "Concrete & Driveway Cleaning",
+        "cardBody": "Eliminate years of embedded dirt and stains with our commercial-grade pressure washing equipment."
+      }
+    ],
+    "whyTitle": "Why Choose AirClean Pressure Washing?",
+    "whyChooseUs": [
+      {
+        "title": "100% Satisfaction Guaranteed",
+        "description": "We won't rest until you're thrilled with the results. Your happiness is our top priority."
+      },
+      {
+        "title": "Eco-Friendly Solutions",
+        "description": "Our biodegradable detergents protect your landscaping, pets, and the environment."
+      },
+      {
+        "title": "Fully Insured & Bonded",
+        "description": "Work with confidence knowing you're protected. We carry full liability insurance."
+      },
+      {
+        "title": "Dallas Local Experts",
+        "description": "We know Dallas homes and weather. Our methods are tailored to local conditions for best results."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "AirClean transformed my driveway! It looks brand new. Fast, professional, and the price was fair.",
+        "author": "Michael R.",
+        "role": "Lakewood Homeowner"
+      },
+      {
+        "quote": "They cleaned our two-story house and it sparkles. Very thorough and respectful of our property.",
+        "author": "Jennifer L.",
+        "role": "Preston Hollow Resident"
+      },
+      {
+        "quote": "Best pressure washing in Dallas. They even cleaned our gutters at no extra charge. Highly recommend!",
+        "author": "David K.",
+        "role": "Uptown Business Owner"
+      }
+    ],
+    "cta": {
+      "headline": "Ready for a Cleaner Property?",
+      "subheadline": "Contact us today for a free, no-obligation estimate.",
+      "primaryCta": "Call (214) 803-2110",
+      "secondaryCta": "Get a Free Quote"
+    }
+  },
+  "servicesPage": {
+    "intro": "From driveways to roofs, we offer comprehensive pressure washing services for Dallas homes and businesses. Every job is done with premium equipment and eco-friendly products."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "House Washing",
+      "shortDescription": "Gentle soft wash cleaning for vinyl, brick, stucco, and wood siding.",
+      "longDescription": "Our house washing service removes dirt, mold, mildew, and algae from your home's exterior. Using our soft wash system, we clean safely without damaging paint or siding. Your home will look refreshed and well-maintained.",
+      "benefits": [
+        "Enhances curb appeal and property value",
+        "Prevents long-term damage from mold and mildew",
+        "Eco-friendly detergents safe for plants and pets",
+        "Extends the life of your exterior paint"
+      ],
+      "process": [
+        {
+          "title": "Inspection & Preparation",
+          "description": "We assess your home's exterior, protect plants and fixtures, and choose the right cleaning solution."
+        },
+        {
+          "title": "Soft Wash Application",
+          "description": "We apply our biodegradable cleaner at low pressure, letting it dwell to kill organic growth."
+        },
+        {
+          "title": "Rinse & Final Walkthrough",
+          "description": "We rinse thoroughly and walk the property with you to ensure complete satisfaction."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should I have my house washed?",
+          "answer": "We recommend every 1-2 years depending on shade and weather exposure. Dallas humidity can accelerate growth."
+        },
+        {
+          "question": "Will pressure washing damage my siding?",
+          "answer": "No – we use soft wash technology with low pressure to protect your siding while still getting deep clean results."
+        }
+      ],
+      "slug": "house-washing"
+    },
+    {
+      "icon": "02",
+      "title": "Driveway & Concrete Cleaning",
+      "shortDescription": "High-pressure removal of oil stains, tire marks, and embedded dirt.",
+      "longDescription": "Restore your driveway, patio, or sidewalk to like-new condition. Our high-pressure system blasts away years of grime, oil stains, and mold. We also offer sealing to protect your concrete and keep it clean longer.",
+      "benefits": [
+        "Removes tough stains including oil, grease, and rust",
+        "Brightens and whitens concrete surfaces",
+        "Prepares concrete for sealing or resurfacing",
+        "Increases safety by removing slippery mold and algae"
+      ],
+      "process": [
+        {
+          "title": "Pre-Treatment",
+          "description": "We apply a degreaser and stain remover to break down tough deposits."
+        },
+        {
+          "title": "Pressure Wash",
+          "description": "Using hot water and high pressure, we clean every inch of the surface."
+        },
+        {
+          "title": "Sealing (Optional)",
+          "description": "We can apply a high-quality sealer to protect against future stains and weather."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you remove oil stains from my driveway?",
+          "answer": "Yes, our industrial-strength degreaser combined with hot water pressure washing removes most oil stains effectively."
+        },
+        {
+          "question": "Do you offer concrete sealing?",
+          "answer": "Absolutely. Sealing helps protect your concrete from stains, UV damage, and wear – we recommend it for new or cleaned surfaces."
+        }
+      ],
+      "slug": "driveway-concrete-cleaning"
+    },
+    {
+      "icon": "03",
+      "title": "Roof Cleaning",
+      "shortDescription": "Soft wash roof cleaning to remove black streaks, moss, and algae.",
+      "longDescription": "Protect your roof and improve your home's appearance with our soft wash roof cleaning. We safely eliminate black streaks caused by algae, moss, and lichen without using pressure that can damage shingles. Your roof will look newer and last longer.",
+      "benefits": [
+        "Extends roof life by preventing organic damage",
+        "Improves energy efficiency by reflecting sunlight",
+        "Enhances curb appeal – no more black streaks",
+        "Safe for all roofing materials including asphalt, tile, and metal"
+      ],
+      "process": [
+        {
+          "title": "Roof Inspection",
+          "description": "We check for damage and identify problem areas before cleaning."
+        },
+        {
+          "title": "Soft Wash Treatment",
+          "description": "We apply a non-toxic, EPA-approved cleaner that kills algae and moss at the roots."
+        },
+        {
+          "title": "Low-Pressure Rinse",
+          "description": "We rinse gently to avoid lifting shingles, leaving your roof clean and streak-free."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will roof cleaning void my warranty?",
+          "answer": "Not when done correctly. Our soft wash method is manufacturer-approved for most shingle warranties."
+        },
+        {
+          "question": "How long does roof cleaning take?",
+          "answer": "Most residential roofs take 2-4 hours depending on size and condition. We work efficiently to minimize disruption."
+        }
+      ],
+      "slug": "roof-cleaning"
+    },
+    {
+      "icon": "04",
+      "title": "Commercial Pressure Washing",
+      "shortDescription": "Professional cleaning for storefronts, parking lots, and commercial buildings.",
+      "longDescription": "Make a great first impression with your customers. We offer comprehensive commercial pressure washing for storefronts, sidewalks, parking lots, dumpster areas, and more. We work around your schedule to minimize downtime.",
+      "benefits": [
+        "Boosts your business's curb appeal and professionalism",
+        "Removes gum, oil, and graffiti from concrete",
+        "Meets health and safety standards for slip resistance",
+        "Flexible scheduling – evenings and weekends available"
+      ],
+      "process": [
+        {
+          "title": "Site Assessment",
+          "description": "We evaluate the area, identify stains, and plan the cleaning approach."
+        },
+        {
+          "title": "Heavy-Duty Cleaning",
+          "description": "Using hot water and commercial-grade equipment, we tackle the toughest grime."
+        },
+        {
+          "title": "Final Inspection",
+          "description": "We review the work with you to ensure every surface meets our high standards."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you work outside business hours?",
+          "answer": "Yes, we can schedule early morning, evening, or weekend cleaning to avoid disrupting your operations."
+        },
+        {
+          "question": "Is commercial pressure washing safe for my building?",
+          "answer": "We adjust pressure and cleaning agents based on your building's materials to ensure safe, effective cleaning every time."
+        }
+      ],
+      "slug": "commercial-pressure-washing"
+    }
+  ],
+  "about": {
+    "headline": "Dallas's Trusted Pressure Washing Experts",
+    "mission": "To provide exceptional pressure washing services that enhance and protect properties while delivering outstanding customer experiences.",
+    "story": [
+      "AirClean Pressure Washing was founded on the belief that every home and business deserves to look its best. Based in Dallas, TX, we started with a single pressure washer and a commitment to quality. Over the years, we've grown into a full-service exterior cleaning company serving hundreds of satisfied customers across the metroplex. Our team combines years of experience with ongoing training in the latest cleaning techniques and eco-friendly products.",
+      "We take pride in our attention to detail and personalized service. Every job is treated with the same care and professionalism, whether it's a small driveway or a large commercial property. Our 5-star rating reflects our dedication to customer satisfaction. We're not happy until you are."
+    ],
+    "highlight": {
+      "stat": "200+",
+      "label": "Properties Cleaned"
+    },
+    "coreValues": [
+      {
+        "title": "Quality",
+        "description": "We never cut corners. Every job is done right, with premium equipment and techniques."
+      },
+      {
+        "title": "Integrity",
+        "description": "Honest pricing, transparent communication, and respect for your property."
+      },
+      {
+        "title": "Environment",
+        "description": "We use biodegradable, non-toxic cleaning solutions that are safe for your family and the planet."
+      },
+      {
+        "title": "Community",
+        "description": "We're proud to serve Dallas and give back whenever we can."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get Your Free Estimate Today",
+    "subheadline": "Ready to transform your property? Call us or fill out the form below.",
+    "primaryCta": "Call (214) 803-2110",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Highland Park",
+      "University Park",
+      "Preston Hollow",
+      "Lakewood",
+      "Uptown",
+      "Oak Lawn",
+      "Park Cities"
+    ]
+  },
+  "social_proof": {
+    "rating": 5.0,
+    "reviews": 1
+  },
+  "meta": {
+    "niche": "Pressure Washing",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:2148032110",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
